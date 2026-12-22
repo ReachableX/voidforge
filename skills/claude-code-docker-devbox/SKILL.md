@@ -44,7 +44,7 @@ docker tag docker.1ms.run/library/node:24-bookworm node:24-bookworm
 
 ### 2. 装 Claude Code（关键坑）
 
-**不要装 `@anthropic-ai/claude-code`** —— npm 会静默丢掉 326MB 原生包，postinstall 必失败。详见 [npm-optional-deps-dropped](../../knowledge/npm-optional-deps-dropped.md)。
+**不要装 `@anthropic-ai/claude-code`** —— npm 会静默丢掉 326MB 原生包，postinstall 必失败。详见 [npm-optional-deps-dropped](https://github.com/ReachableX/voidforge/blob/main/knowledge/npm-optional-deps-dropped.md)。
 
 ```dockerfile
 RUN npm config set registry https://registry.npmmirror.com \
@@ -116,7 +116,7 @@ const rows = db.prepare("select id,name,settings_config,is_current from provider
 3. 写入新供应商 env
 4. 清除 `settings.model` 免残留
 
-详见 [provider-key-residue](../../knowledge/provider-key-residue.md)。
+详见 [provider-key-residue](https://github.com/ReachableX/voidforge/blob/main/knowledge/provider-key-residue.md)。
 
 ## 验证清单
 
@@ -158,15 +158,15 @@ docker exec claude-devbox bash -c 'node -v; git --version; python3 -V; uv --vers
 
 | 现象 | 去看 |
 |---|---|
-| 拉镜像几十分钟 | [docker-hub-slow-in-cn](../../knowledge/docker-hub-slow-in-cn.md) |
-| 挂了 VPN 还慢 | [vpn-does-not-apply-to-docker](../../knowledge/vpn-does-not-apply-to-docker.md) |
-| claude 装不上 | [npm-optional-deps-dropped](../../knowledge/npm-optional-deps-dropped.md) |
-| 免审批被拒绝 | [root-bypass-needs-is-sandbox](../../knowledge/root-bypass-needs-is-sandbox.md) |
-| 切了供应商还提示旧模型 | [provider-key-residue](../../knowledge/provider-key-residue.md) |
-| /model 菜单分不清 | [model-vs-model-name](../../knowledge/model-vs-model-name.md) |
-| .cmd 出现乱码错误 | [cmd-utf8-mojibake](../../knowledge/cmd-utf8-mojibake.md) |
-| 项目读写很慢 | [wsl-mnt-slow](../../knowledge/wsl-mnt-slow.md) |
-| 供应商配置不同步 | [ccswitch-is-windows-gui](../../knowledge/ccswitch-is-windows-gui.md) |
+| 拉镜像几十分钟 | [docker-hub-slow-in-cn](https://github.com/ReachableX/voidforge/blob/main/knowledge/docker-hub-slow-in-cn.md) |
+| 挂了 VPN 还慢 | [vpn-does-not-apply-to-docker](https://github.com/ReachableX/voidforge/blob/main/knowledge/vpn-does-not-apply-to-docker.md) |
+| claude 装不上 | [npm-optional-deps-dropped](https://github.com/ReachableX/voidforge/blob/main/knowledge/npm-optional-deps-dropped.md) |
+| 免审批被拒绝 | [root-bypass-needs-is-sandbox](https://github.com/ReachableX/voidforge/blob/main/knowledge/root-bypass-needs-is-sandbox.md) |
+| 切了供应商还提示旧模型 | [provider-key-residue](https://github.com/ReachableX/voidforge/blob/main/knowledge/provider-key-residue.md) |
+| /model 菜单分不清 | [model-vs-model-name](https://github.com/ReachableX/voidforge/blob/main/knowledge/model-vs-model-name.md) |
+| .cmd 出现乱码错误 | [cmd-utf8-mojibake](https://github.com/ReachableX/voidforge/blob/main/knowledge/cmd-utf8-mojibake.md) |
+| 项目读写很慢 | [wsl-mnt-slow](https://github.com/ReachableX/voidforge/blob/main/knowledge/wsl-mnt-slow.md) |
+| 供应商配置不同步 | [ccswitch-is-windows-gui](https://github.com/ReachableX/voidforge/blob/main/knowledge/ccswitch-is-windows-gui.md) |
 
 ## 参考实现
 
