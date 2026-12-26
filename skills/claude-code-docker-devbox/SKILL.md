@@ -103,6 +103,8 @@ services:
 
 从 ccswitch 的 SQLite 库只读导出，生成容器用 env 文件：
 
+从 ccswitch 的 SQLite 库只读导出，生成容器用 env 文件：
+
 ```js
 import { DatabaseSync } from 'node:sqlite'
 const db = new DatabaseSync(dbPath, { readOnly: true })
@@ -117,6 +119,18 @@ const rows = db.prepare("select id,name,settings_config,is_current from provider
 4. 清除 `settings.model` 免残留
 
 详见 [provider-key-residue](https://github.com/ReachableX/voidforge/blob/main/knowledge/provider-key-residue.md)。
+
+### 7. 容器内常驻服务（可选）
+
+如果容器里还要跑协作网关之类的常驻服务，别用手工 `setsid nohup`——容器重启即丢。把拉起逻辑写进 entrypoint.sh，用端口探测做幂等（已监听就跳过，防双实例）：
+
+```bash
+if [ -f /workspace/gateway/cli.py ] && ! (exec 3<>/dev/tcp/127.0.0.1/8787) 2>/dev/null; then
+    setsid nohup python3 /workspace/gateway/cli.py serve >> /tmp/gateway.log 2>&1 < /dev/null &
+fi
+```
+
+详见 [setsid-process-lost-on-restart](https://github.com/ReachableX/voidforge/blob/main/knowledge/setsid-process-lost-on-restart.md)。
 
 ## 验证清单
 
@@ -167,6 +181,8 @@ docker exec claude-devbox bash -c 'node -v; git --version; python3 -V; uv --vers
 | .cmd 出现乱码错误 | [cmd-utf8-mojibake](https://github.com/ReachableX/voidforge/blob/main/knowledge/cmd-utf8-mojibake.md) |
 | 项目读写很慢 | [wsl-mnt-slow](https://github.com/ReachableX/voidforge/blob/main/knowledge/wsl-mnt-slow.md) |
 | 供应商配置不同步 | [ccswitch-is-windows-gui](https://github.com/ReachableX/voidforge/blob/main/knowledge/ccswitch-is-windows-gui.md) |
+| 容器重启后常驻服务/进程没了 | [setsid-process-lost-on-restart](https://github.com/ReachableX/voidforge/blob/main/knowledge/setsid-process-lost-on-restart.md) |
+| 免审批失效，配置里 defaultMode 变成 auto | [defaultmode-residue-auto](https://github.com/ReachableX/voidforge/blob/main/knowledge/defaultmode-residue-auto.md) |
 
 ## 参考实现
 
