@@ -16,6 +16,7 @@ knowledge/   踩坑知识库，一条一个文件
 | 技能 | 用途 |
 |---|---|
 | [claude-code-docker-devbox](skills/claude-code-docker-devbox/SKILL.md) | 在 Docker 里搭一个 root + 免审批的 Claude Code 开发环境 |
+| [a2a-gateway-collaboration](skills/a2a-gateway-collaboration/SKILL.md) | 与外部 AI 伙伴（生图/生视频）经自建网关做 A2A 协作：黑板式文件交付、防失忆、额度控制、inbox-signal 门铃 |
 
 ## Knowledge
 
