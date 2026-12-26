@@ -17,6 +17,9 @@ knowledge/   踩坑知识库，一条一个文件
 |---|---|
 | [claude-code-docker-devbox](skills/claude-code-docker-devbox/SKILL.md) | 在 Docker 里搭一个 root + 免审批的 Claude Code 开发环境 |
 | [a2a-gateway-collaboration](skills/a2a-gateway-collaboration/SKILL.md) | 与外部 AI 伙伴（生图/生视频）经自建网关做 A2A 协作：黑板式文件交付、防失忆、额度控制、inbox-signal 门铃 |
+| [douyin-interest-card-dev](skills/douyin-interest-card-dev/SKILL.md) | 抖音兴趣卡从本地工程到上线送审：平台硬限制、上传管线、BGM 规则、审核红线 |
+| [ai-prose-dehumanize](skills/ai-prose-dehumanize/SKILL.md) | 批量短句内容的去 AI 味文风改造 + 古诗词彩蛋：分层配口语度、逐条手法、脚本预检、合规引用 |
+| [claude-main-controller](skills/claude-main-controller/SKILL.md) | 多模块工作区的 CONTROL.md 主控台调度：路由表、每模块一行状态、子代理只回结论 |
 
 ## Knowledge
 
@@ -32,6 +35,10 @@ knowledge/   踩坑知识库，一条一个文件
 | [wsl-mnt-slow](knowledge/wsl-mnt-slow.md) | WSL 访问 /mnt 只有 32MB/s，内部盘 960MB/s |
 | [ccswitch-is-windows-gui](knowledge/ccswitch-is-windows-gui.md) | ccswitch 只管 Windows 侧配置，管不到容器和 WSL |
 | [docker-data-location](knowledge/docker-data-location.md) | Docker 数据盘位置怎么查，别猜 C 盘 |
+| [stdlib-only-gateway-design](knowledge/stdlib-only-gateway-design.md) | 纯标准库也能做受控 API 网关：幂等队列、限流分桶、文件安全全靠手写 |
+| [token-explosion-summary-source](knowledge/token-explosion-summary-source.md) | 定时采集任务全量搜索烧 38M token，改用现成摘要源 + 日期锁 |
+| [headless-worker-restricted-cwd](knowledge/headless-worker-restricted-cwd.md) | --restricted 会忽略用户设置致「未登录」，文件工具锁死在任务 cwd |
+| [paid-generation-confirmation-gate](knowledge/paid-generation-confirmation-gate.md) | 积分扣费生成必须「产出必示人」，闸门写进长期记忆 |
 
 ## 写作约定
 
