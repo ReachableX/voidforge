@@ -1,6 +1,6 @@
 ---
 name: a2a-gateway-collaboration
-description: 与外部 AI 伙伴（如 Muse）经自建协作网关做 A2A 协作的完整范式：架构分工、防失忆、文件交付、额度控制、失败教训
+description: 经自建协作网关与外部 AI 伙伴（如 Muse）做 A2A 协作的范式参考：黑板式文件交付、防失忆规格前置、额度控制、inbox-signal 门铃。当提到 A2A、协作网关、外部 AI 协作、生图/生视频外包、inbox-signal、跨机交付素材时参考。
 metadata:
   type: reference
 ---

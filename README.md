@@ -20,6 +20,8 @@ knowledge/   踩坑知识库，一条一个文件
 | [douyin-interest-card-dev](skills/douyin-interest-card-dev/SKILL.md) | 抖音兴趣卡从本地工程到上线送审：平台硬限制、上传管线、BGM 规则、审核红线 |
 | [ai-prose-dehumanize](skills/ai-prose-dehumanize/SKILL.md) | 批量短句内容的去 AI 味文风改造 + 古诗词彩蛋：分层配口语度、逐条手法、脚本预检、合规引用 |
 | [claude-main-controller](skills/claude-main-controller/SKILL.md) | 多模块工作区的 CONTROL.md 主控台调度：路由表、每模块一行状态、子代理只回结论 |
+| [research-agent-loop](skills/research-agent-loop/SKILL.md) | 调研型 agent loop：三层规格（结论/机制/可照做规格）、任务书六要素、抽样反查、loop 复盘 |
+| [personal-learning-system](skills/personal-learning-system/SKILL.md) | 个人学习系统设计模式：学练析沉淀闭环、按掌握度推进、check.py 自动快照、过程埋点、夜间审计 |
 
 ## Knowledge
 
@@ -39,6 +41,9 @@ knowledge/   踩坑知识库，一条一个文件
 | [token-explosion-summary-source](knowledge/token-explosion-summary-source.md) | 定时采集任务全量搜索烧 38M token，改用现成摘要源 + 日期锁 |
 | [headless-worker-restricted-cwd](knowledge/headless-worker-restricted-cwd.md) | --restricted 会忽略用户设置致「未登录」，文件工具锁死在任务 cwd |
 | [paid-generation-confirmation-gate](knowledge/paid-generation-confirmation-gate.md) | 积分扣费生成必须「产出必示人」，闸门写进长期记忆 |
+| [voice-no-soundcard-in-container](knowledge/voice-no-soundcard-in-container.md) | 容器无 /dev/snd，麦克风物理在宿主；Web Speech API 国内不可用，选型前先探硬件边界 |
+| [subagent-resume-after-kill](knowledge/subagent-resume-after-kill.md) | 子代理中断后，同角色新代理只做检查已有代码 + 收尾验证，不推翻重写 |
+| [subagent-report-verify-before-relay](knowledge/subagent-report-verify-before-relay.md) | 子代理报告抽样反查（grep 定位 文件:行号）全命中才转述，防编造 |
 
 ## 写作约定
 

@@ -1,6 +1,6 @@
 ---
 name: claude-code-docker-devbox
-description: 在 Docker 中搭建一个 root + 免审批的 Claude Code 开发环境，只暴露指定工作目录，支持多 API 供应商切换。适用于想让 AI 自由执行命令但又不愿波及宿主的场景。
+description: 在 Docker 容器中搭建 root + 免审批（bypassPermissions + IS_SANDBOX）的 Claude Code 隔离开发环境：镜像构建、docker-compose、供应商切换（ccs）、常驻服务自启。当搭建容器开发环境、改 dev.cmd/docker-compose、处理 ccs 供应商切换、容器免审批报错或镜像拉取缓慢时使用。
 ---
 
 # Claude Code Docker 隔离开发环境

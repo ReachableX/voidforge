@@ -1,6 +1,6 @@
 ---
 name: douyin-interest-card-dev
-description: 抖音兴趣卡（个人页作品）从本地工程到上线送审的全流程：平台硬限制清单、transfer-file 上传管线、BGM 规则、审核红线与确认点
+description: 抖音兴趣卡（个人页作品）从本地工程到上线送审的全流程技能：平台硬限制、interest-card-cli 上传管线、BGM 规则、审核红线。当报错 CARD_CREATE_NOT_ALLOWED/CARD_NOT_FOUND、transfer-file 上传失败、配置 BgMusicUrl/BgmConfig、OpenCard 端能力受限，或提到兴趣卡、送审、提额时使用。
 metadata:
   type: reference
 ---
